@@ -1,9 +1,4 @@
-\# The Darkside Detective Vita
-
-
-
-<p align="center"><img src="screenshots/dd1_1.jpg"></p>
-
+# The Darkside Detective Vita
 
 
 This is a port of The Darkside Detective for the PlayStation Vita.
