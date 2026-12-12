@@ -17,8 +17,9 @@ Please support the developers by buying this game. Don't pirate it!
 
 # How to Install
 - Buy [The Darkside Detective from Steam](https://store.steampowered.com/app/368390/The\_Darkside\_Detective/) and install it.
-- Download the `Build-DarksideDetective1-Vita.exe` and `DarksideDetective1.vpk` from the Release page.
+- Download the `Build-DarksideDetective1-Vita.exe` and `DarksideDetective.shell..vpk` from the Release page.
 - Run `Build-DarksideDetective1-Vita.exe` in the same directory as `DarksideDetective1.vpk` to build the final installable VPK.
+- Note: This may take a while to run as the assets are packaged for the PlayStation Vita. The final VPK should be 245 MB in size.
 - **Optional**: For trophies to be unlockable, install [NoTrpDRM](https://github.com/Rinnegatamante/NoTrpDrm).
 
 
