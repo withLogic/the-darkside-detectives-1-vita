@@ -2,7 +2,7 @@
 
 
 
-<p align="center"><img src="./screenshots/game.png"></p>
+<p align="center"><img src="./screenshots/dd1_1.jpg"></p>
 
 
 
